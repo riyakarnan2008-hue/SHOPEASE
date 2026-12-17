@@ -90,10 +90,6 @@ E-Commerce/
 | Category     | E-Commerce         |
 | Status       | Development        |
 
-## Author
-
-Developed as part of an academic project to explore modern web development and e-commerce technologies.
-
 ---
 
 *Building digital shopping experiences through technology.* 
